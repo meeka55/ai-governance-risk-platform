@@ -45,6 +45,28 @@ The Streamlit dashboard contains seven sections:
 6. Drift Monitoring
 7. Audit Trail
 
+### Dashboard Screenshots
+
+The following screenshots demonstrate the platform interface using synthetic demonstration data.
+
+#### Governance Dashboard Overview
+
+Centralized visibility into registered AI systems, risk exposure, pending governance reviews, and monitoring alerts.
+
+![AI Governance Dashboard Overview](docs/images/dashboard-overview.png)
+
+#### Governance Reviews
+
+Track governance review records, reviewer decisions, and review status.
+
+![Governance Reviews](docs/images/governance-reviews.png)
+
+#### Audit Trail
+
+Review recorded governance activities and monitoring events for traceability.
+
+![AI Governance Audit Trail](docs/images/audit-trail.png)
+
 ## Architecture
 
 The application follows a layered architecture:
