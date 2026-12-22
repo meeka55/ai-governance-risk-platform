@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.env
+*.db
+data/*
+!data/.gitkeep
+.streamlit/secrets.toml
+
+# Local environment and editor files
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
